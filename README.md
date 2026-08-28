@@ -75,3 +75,5 @@ Una segunda fase puede incorporar Supabase para autenticación, PostgreSQL y pol
 ---
 
 Todos los nombres, RUT, correos, direcciones y valores incluidos en la demostración son ficticios.
+
+**Demostración pública:** [Ver CotizaFlow en funcionamiento](https://cotizaflow-seven.vercel.app/)
